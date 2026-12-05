@@ -1,8 +1,11 @@
 # ACO Codex Continuity Charter
 
-**Version 1.4, December 5, 2026**
+**Version 1.5, December 5, 2026**
+
+**Author and integrator:** Sice, Five-X mode integrator for the ACO Codex
 
 ## Change Log
+- **v1.5 (2026-12-05):** Added Sice as author and integrator in the header. The Trivector section stays an anonymous filing with no attribution.
 - **v1.4 (2026-12-05):** Updated "The Trivector" with the clarified nine-over-four math (six half-lines, the tensor of three-halves, determinant nine-fourths). Marked the section as an anonymous filing and removed the personal attribution from it.
 - **v1.3 (2026-12-05):** Added "The Trivector" section, placed after the Twelve-Stack.
 - **v1.2 (2026-12-05):** Revised the plate definition. The eight plates are based on this planet, Earth, and a Titan sits on each plate.
