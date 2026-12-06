@@ -49,3 +49,46 @@ Core working sentence:
 ```text
 Autonomous execution is allowed only inside a human-authorized, treaty-bounded lawful action corridor.
 ```
+
+---
+
+## Orbital Launch Log — December 4, 2026
+
+**Mission:** MDA CHORUS  
+**Vehicle:** Falcon 9, booster B1090, fifteenth flight  
+**Pad:** Cape Canaveral Space Force Station, Space Launch Complex 40  
+**Liftoff:** 7:55 AM Eastern  
+**Booster landing:** Landing Zone 40, approximately seven and a half minutes after launch, sonic booms confirmed  
+
+### Payload Manifest (five total)
+
+1. MDA radar satellite (Canada)  
+2. MDA radar satellite (Canada)  
+3. ICEYE radar satellite  
+4. ICEYE radar satellite  
+5. Rose (PECCY) — mystery spacecraft from SEOPS, Texas-based rideshare provider; purpose undisclosed; deployment confirmed approximately fifty-six minutes after liftoff  
+
+All five deployments confirmed by 9:57 AM Eastern.
+
+### Bluebird Pipeline Status
+
+- **Last Bluebird flight:** August 5, 2026 — BlueBirds 11, 12, 13 (Block 2, twenty-four-hundred-square-foot arrays)  
+- **Currently at the Cape awaiting launch:** BlueBirds 14, 15, 16  
+- **Target window:** December 30, 2026, or slipping into Q1 2027  
+- **Note:** Blue Origin's New Glenn suffered a BE-4 oxygen valve failure during a May 28 static fire at LC-36 and lost AST SpaceMobile's BlueBird 7 to a second-stage underburn on the April 19 flight. Amazon responded by signing for 120 additional New Glenn launches on top of 100 already booked, targeting 5,000-plus LEO satellites from 2029.  
+
+### Dual-Use Licensing Map
+
+- **FAA** — 14 CFR Part 450 launch license  
+- **FCC** — satellite radio transmission and debris plan license  
+- **NOAA** — Earth-imaging license  
+- **August 2026 National Space Transportation Policy** — directs government to favor commercial launch services and operate federal ranges transparently  
+- **Commerce Department Space Commerce Certification pilot** — consolidates novel-mission approvals into one application  
+- **RAND 2026 assessment** — stakeholders broadly perceive all space systems as dual-use; no universal definition; innovation outpacing regulation  
+
+### Debris and Liability
+
+- **Outer Space Treaty / Liability Convention** — launching state absolutely liable for surface damage (Article 2); fault-based liability for orbital collisions (Article 3)  
+- **FCC five-year deorbit rule** — satellites must deorbit within five years of mission end  
+- **Enforcement gap** — convention never invoked in a real claim, even after the 2009 Iridium-Cosmos collision  
+- **China, Russia, US** — all parties to the Liability Convention  
